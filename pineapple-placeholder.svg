@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7f0dc"/><stop offset="1" stop-color="#b6cf9b"/></linearGradient><linearGradient id="fruit" x2="1" y2="1"><stop stop-color="#f8d65d"/><stop offset="1" stop-color="#d89a25"/></linearGradient></defs>
+<rect width="900" height="600" fill="url(#bg)"/><circle cx="450" cy="320" r="205" fill="#ffffff" opacity=".22"/>
+<g transform="translate(450 330) rotate(-8)"><path d="M-25 -145 Q-130 -275 -100 -350 Q-35 -300 0 -190 Q15 -320 65 -370 Q95 -260 30 -150 Q130 -265 160 -260 Q150 -160 50 -100" fill="#32734b" stroke="#24583b" stroke-width="10"/>
+<path d="M0 -155 C-130 -155 -180 -45 -155 100 C-135 230 135 230 155 100 C180 -45 130 -155 0 -155Z" fill="url(#fruit)" stroke="#b57b1c" stroke-width="9"/>
+<g stroke="#b57b1c" stroke-width="8" opacity=".8"><path d="M-130 -95 L130 155 M-155 -25 L75 185 M-95 -145 L155 100 M130 -95 L-130 155 M155 -25 L-75 185 M95 -145 L-155 100"/></g>
+<g fill="#fff0a5"><circle cx="-85" cy="-75" r="7"/><circle cx="-25" cy="-110" r="7"/><circle cx="45" cy="-80" r="7"/><circle cx="100" cy="-25" r="7"/><circle cx="-115" cy="10" r="7"/><circle cx="-55" cy="45" r="7"/><circle cx="20" cy="15" r="7"/><circle cx="85" cy="75" r="7"/><circle cx="-75" cy="120" r="7"/><circle cx="0" cy="145" r="7"/></g></g>
+<text x="450" y="555" font-family="Arial,sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#23452f" letter-spacing="5">FRESH PINEAPPLES</text></svg>

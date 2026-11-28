@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SSL Agro Empire — growing opportunity through matoke plantations, coffee farming and pineapple sales.">
+  <meta name="theme-color" content="#123c2b">
+  <title>SSL Agro Empire | Savoir semer, savoir réussir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#123c2b;--green:#1f6845;--leaf:#76a85b;--gold:#e4b85c;--cream:#f7f5ed;--ink:#1d2b23;--muted:#647168;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{color:inherit;text-decoration:none} img{display:block;width:100%;object-fit:cover}
+    .container{width:min(1160px,91%);margin:auto}
+    .topbar{background:#0b2c20;color:#dce8dc;font-size:.82rem;padding:9px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(247,245,237,.96);backdrop-filter:blur(12px);border-bottom:1px solid #e8e5d9}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.07em;color:var(--forest)}
+    .brand-mark{width:43px;height:43px;border-radius:14px;background:var(--forest);display:grid;place-items:center;color:var(--gold);font-size:1.35rem}
+    .brand small{display:block;font-size:.62rem;letter-spacing:.14em;color:var(--muted);font-weight:600}
+    .navlinks{display:flex;gap:27px;align-items:center;font-size:.9rem;font-weight:600}
+    .navlinks a:hover{color:var(--green)} .nav-cta,.button{background:var(--gold);color:#18291e;padding:12px 19px;border-radius:7px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;transition:.2s}
+    .nav-cta:hover,.button:hover{transform:translateY(-2px);filter:brightness(.97)}
+    .menu{display:none;background:none;border:0;font-size:1.7rem;color:var(--forest)}
+    .hero{position:relative;min-height:640px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(5,30,20,.88),rgba(7,38,25,.58) 55%,rgba(7,38,25,.12)),url("assets/banana-hillside.jpg") center 48%/cover}
+    .hero-content{max-width:700px;padding:90px 0}
+    .eyebrow{color:var(--gold);font-size:.76rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+    h1,h2,h3{font-family:"Playfair Display",serif;line-height:1.13}
+    h1{font-size:clamp(3rem,7vw,5.7rem);margin:18px 0}
+    h1 span{color:var(--gold)} .hero p{font-size:1.12rem;max-width:570px;color:#e5eee7}
+    .motto{font-family:"Playfair Display",serif;font-style:italic;color:#f6d88e;font-size:1.25rem;margin:18px 0 28px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}.button-outline{border:1px solid #dce8dc;color:white;padding:11px 19px;border-radius:7px;font-weight:700}
+    .trust-row{display:flex;gap:28px;flex-wrap:wrap;margin-top:55px;color:#e2ebe3;font-size:.86rem}
+    .trust-row strong{color:var(--gold);font-size:1.2rem;display:block}
+    section{padding:88px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}.section-head h2{font-size:clamp(2.2rem,4vw,3.3rem);color:var(--forest);margin:12px 0}.section-head p{color:var(--muted)}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .intro-photo{position:relative}.intro-photo img{height:490px;border-radius:12px}
+    .photo-note{position:absolute;bottom:22px;left:-18px;background:var(--gold);padding:17px 22px;border-radius:8px;font-weight:800;color:#243626;box-shadow:0 12px 35px #0002}
+    .intro-copy h2{font-size:clamp(2.2rem,4vw,3.3rem);color:var(--forest);margin:13px 0 20px}.intro-copy p{color:var(--muted)}
+    .checks{list-style:none;padding:0;margin:25px 0}.checks li{margin:12px 0;font-weight:600}.checks li:before{content:"✓";color:var(--green);font-weight:900;margin-right:12px}
+    .services{background:#edf1e8}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 12px 35px #183b2810;transition:.25s}.card:hover{transform:translateY(-6px)}
+    .card img{height:245px}.card-body{padding:25px}.card-tag{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--green);font-weight:800}.card h3{font-size:1.65rem;color:var(--forest);margin:10px 0}.card p{color:var(--muted);font-size:.94rem}.text-link{color:var(--green);font-weight:800;font-size:.9rem}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:13px}.gallery-grid a{overflow:hidden;border-radius:9px;position:relative;background:#dfe8dc}.gallery-grid a:first-child{grid-column:span 2;grid-row:span 2}.gallery-grid a:nth-child(5){grid-column:span 2}.gallery-grid img{height:100%;transition:.4s}.gallery-grid a:hover img{transform:scale(1.05)}
+    .gallery-grid a:after{content:attr(data-caption);position:absolute;bottom:0;left:0;right:0;padding:24px 13px 12px;color:white;font-size:.84rem;font-weight:700;background:linear-gradient(transparent,#071d13b8)}
+    .promise{background:var(--forest);color:white}.promise .section-head h2{color:white}.promise .section-head p{color:#c6d6c9}
+    .promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center}.promise-item{padding:20px}.promise-icon{width:58px;height:58px;border:1px solid #8eaa91;border-radius:50%;display:grid;place-items:center;margin:0 auto 18px;font-size:1.5rem;color:var(--gold)}.promise-item h3{font-size:1.35rem;color:#f5d58b}.promise-item p{color:#c8d8cc;font-size:.93rem}
+    .cta-band{background:var(--gold);padding:45px 0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.cta-inner h2{font-size:2rem;color:#1c3425;margin:0}.cta-inner p{margin:7px 0 0;color:#43533f}.button-dark{background:var(--forest);color:white}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}.contact-copy h2{font-size:2.7rem;color:var(--forest);margin:12px 0}.contact-copy p{color:var(--muted)}.contact-details{margin-top:25px}.contact-details div{margin:13px 0}.contact-details strong{display:block;color:var(--forest)}
+    form{background:white;padding:30px;border-radius:12px;box-shadow:0 12px 35px #183b2810;display:grid;gap:15px}label{font-weight:700;font-size:.86rem;color:var(--forest)}input,textarea,select{width:100%;margin-top:6px;padding:13px 14px;border:1px solid #dce3d8;border-radius:7px;font:inherit;background:#fcfcf9}textarea{min-height:120px;resize:vertical}form button{border:0;cursor:pointer;font:inherit}
+    footer{background:#09271c;color:#c6d4c9;padding:35px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{color:white;font-weight:800;letter-spacing:.1em}.copyright{font-size:.82rem;color:#9eb3a4}
+    @media(max-width:800px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:22px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ddd}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:590px}.intro-grid,.contact-grid{grid-template-columns:1fr}.intro-photo img{height:360px}.photo-note{left:10px}.cards{grid-template-columns:1fr 1fr}.promise-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.gallery-grid a:first-child{grid-column:span 2;grid-row:span 1}.gallery-grid a:nth-child(5){grid-column:span 1}.cta-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){section{padding:65px 0}.cards{grid-template-columns:1fr}.hero-content{padding:70px 0}.trust-row{gap:15px}.gallery-grid{grid-auto-rows:125px}.topbar .container{justify-content:center;text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Rooted in the land. Growing for tomorrow.</span><span>Matoke • Coffee • Pineapples&nbsp; | &nbsp;<a href="mailto:ssebaggalasudais475@gmail.com">ssebaggalasudais475@gmail.com</a></span></div></div>
+  <header><nav class="container">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span><span>SSL AGRO EMPIRE<small>GROW • CULTIVATE • SUCCEED</small></span></a>
+    <button class="menu" aria-label="Open menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+    <div class="navlinks"><a href="#about">About</a><a href="#products">Our ventures</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+    <a class="nav-cta" href="#contact">Let's grow together ↗</a>
+  </nav></header>
+
+  <main>
+    <section class="hero" id="home"><div class="container"><div class="hero-content">
+      <div class="eyebrow">Cultivating value • Growing futures</div>
+      <h1>From the soil,<br><span>great things grow.</span></h1>
+      <p>We are passionate about agriculture — nurturing productive matoke and coffee plantations while bringing quality pineapples to market.</p>
+      <div class="motto">“Savoir semer, savoir réussir”</div>
+      <div class="hero-actions"><a class="button" href="#products">Explore our ventures</a><a class="button-outline" href="#contact">Get in touch</a></div>
+      <div class="trust-row"><div><strong>03</strong>Core ventures</div><div><strong>🌱</strong>Farm-first approach</div><div><strong>🤝</strong>Built on trust</div></div>
+    </div></div></section>
+
+    <section id="about"><div class="container intro-grid">
+      <div class="intro-photo"><img src="assets/matoke-harvest.jpg" alt="Fresh green matoke bunch harvested on the farm"><div class="photo-note">Growing with purpose.</div></div>
+      <div class="intro-copy"><div class="eyebrow">Welcome to SSL Agro Empire</div><h2>Planting today for a more fruitful tomorrow.</h2>
+        <p>SSL Agro Empire is an agriculture-focused enterprise with interests in matoke plantations, coffee-bean production and pineapple sales. We believe successful farming begins with knowledge, care for the land and commitment to quality.</p>
+        <p>Our motto, <em>“Savoir semer, savoir réussir”</em> — “Know how to sow, know how to succeed” — reflects our belief that thoughtful planting creates lasting value.</p>
+        <ul class="checks"><li>Matoke plantation development</li><li>Coffee growing and bean production</li><li>Fresh pineapple sales</li></ul>
+        <a class="text-link" href="#contact">Talk to our team →</a>
+      </div>
+    </div></section>
+
+    <section class="services" id="products"><div class="container">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>Our agricultural ventures</h2><p>Three connected ventures, guided by care, consistency and a passion for agriculture.</p></div>
+      <div class="cards">
+        <article class="card"><img src="assets/banana-plantation.jpg" alt="Green banana and matoke plantation"><div class="card-body"><div class="card-tag">01 / Plantation</div><h3>Matoke plantations</h3><p>We grow and develop matoke plantations, with a focus on healthy crops and productive farming landscapes.</p><a class="text-link" href="#contact">Enquire about matoke →</a></div></article>
+        <article class="card"><img src="assets/coffee-cherries.jpg" alt="Coffee cherries growing on branches"><div class="card-body"><div class="card-tag">02 / Coffee</div><h3>Coffee-bean plantations</h3><p>From green cherries on the branch to ripe coffee harvests, we are committed to nurturing coffee crops.</p><a class="text-link" href="#contact">Enquire about coffee →</a></div></article>
+        <article class="card"><img src="assets/pineapple-sales.jpg" alt="Fresh pineapples being transported for sale in a farming area"><div class="card-body"><div class="card-tag">03 / Fresh produce</div><h3>Pineapple selling</h3><p>We offer pineapples for customers looking for fresh fruit. Contact us to discuss availability and orders.</p><a class="text-link" href="#contact">Ask about pineapples →</a></div></article>
+      </div>
+    </div></section>
+
+    <section id="gallery"><div class="container">
+      <div class="section-head"><div class="eyebrow">A look at our world</div><h2>On the farm</h2><p>A glimpse of the crops, harvests and green landscapes that inspire our work.</p></div>
+      <div class="gallery-grid">
+        <a href="assets/matoke-harvest.jpg" target="_blank" data-caption="Matoke harvest"><img src="assets/matoke-harvest.jpg" alt="Matoke bunch ready for harvest"></a>
+        <a href="assets/farm-landscape.jpg" target="_blank" data-caption="Our green landscapes"><img src="assets/farm-landscape.jpg" alt="Rolling green agricultural landscape"></a>
+        <a href="assets/coffee-bunches.jpg" target="_blank" data-caption="Coffee growing on the tree"><img src="assets/coffee-bunches.jpg" alt="Clusters of green coffee cherries"></a>
+        <a href="assets/coffee-canopy.jpg" target="_blank" data-caption="Coffee canopy"><img src="assets/coffee-canopy.jpg" alt="Coffee tree with lush leaves and fruit"></a>
+        <a href="assets/banana-hillside.jpg" target="_blank" data-caption="Matoke country"><img src="assets/banana-hillside.jpg" alt="Banana plantation beneath green hills"></a>
+        <a href="assets/coffee-harvest.jpg" target="_blank" data-caption="Coffee harvest"><img src="assets/coffee-harvest.jpg" alt="Freshly picked coffee cherries"></a>
+        <a href="assets/farm-team.jpg" target="_blank" data-caption="People and the land"><img src="assets/farm-team.jpg" alt="Person standing in a grassy farm field"></a>
+        <a href="assets/coffee-ripening.jpg" target="_blank" data-caption="Coffee cherries ripening"><img src="assets/coffee-ripening.jpg" alt="Coffee cherries at different stages of ripening"></a>
+      </div>
+    </div></section>
+
+    <section class="promise"><div class="container"><div class="section-head"><div class="eyebrow">Our approach</div><h2>Good agriculture starts with good principles.</h2><p>We want every seed planted and every relationship built to contribute to a stronger future.</p></div>
+      <div class="promise-grid">
+        <div class="promise-item"><div class="promise-icon">🌿</div><h3>Care for the land</h3><p>We value responsible cultivation and the long-term health of our growing environment.</p></div>
+        <div class="promise-item"><div class="promise-icon">🌾</div><h3>Quality mindset</h3><p>We believe attention to detail throughout growing and harvesting makes a difference.</p></div>
+        <div class="promise-item"><div class="promise-icon">🤝</div><h3>Growing together</h3><p>We welcome lasting relationships with customers, partners and fellow agriculturalists.</p></div>
+      </div>
+    </div></section>
+
+    <div class="cta-band"><div class="container cta-inner"><div><h2>Let’s make something grow.</h2><p>Looking for matoke, coffee or fresh pineapples? Start a conversation with SSL Agro Empire.</p></div><a class="button button-dark" href="#contact">Contact SSL Agro Empire →</a></div></div>
+
+    <section id="contact"><div class="container contact-grid">
+      <div class="contact-copy"><div class="eyebrow">Get in touch</div><h2>Let’s talk agriculture.</h2><p>For product enquiries, plantation discussions or business partnerships, send us a message. We’ll be glad to hear from you.</p>
+        <div class="contact-details"><div><strong>Business</strong>SSL Agro Empire</div><div><strong>Our focus</strong>Matoke plantations · Coffee beans · Pineapple sales</div><div><strong>Motto</strong>Savoir semer, savoir réussir</div><div><strong>Phone / WhatsApp</strong>
+          <a href="tel:+256783078732">+256 783 078 732</a><br>
+          <a href="https://wa.me/256783078732" target="_blank" rel="noopener">Chat on WhatsApp</a><br>
+          <a href="tel:+256745251931">+256 745 251 931</a><br>
+          <a href="https://wa.me/256745251931" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div><div><strong>Email</strong><a href="mailto:ssebaggalasudais475@gmail.com">ssebaggalasudais475@gmail.com</a></div></div>
+      </div>
+      <form id="contactForm"><div><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required></div>
+        <div><label for="interest">I'm interested in</label><select id="interest" name="interest"><option>Matoke plantations</option><option>Coffee beans / plantations</option><option>Pineapple purchase</option><option>Partnership or other enquiry</option></select></div>
+        <div><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us what you are looking for..." required></textarea></div>
+        <button class="button" type="submit">Prepare enquiry ↗</button>
+        <small style="color:#78847b">Your enquiry will open in your email app, addressed to SSL Agro Empire.</small>
+      </form>
+    </div></section>
+  </main>
+  <footer><div class="container footer-inner"><div><div class="footer-brand">SSL AGRO EMPIRE</div><div style="font-family:'Playfair Display',serif;font-style:italic;color:#e4b85c">Savoir semer, savoir réussir</div></div><div class="copyright">© <span id="year"></span> SSL Agro Empire. All rights reserved.</div></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const interest=document.getElementById('interest').value;
+      const message=document.getElementById('message').value.trim();
+      const body=`Name: ${name}%0AInterest: ${interest}%0AMessage: ${message}`;
+      window.location.href=`mailto:ssebaggalasudais475@gmail.com?subject=${encodeURIComponent('Enquiry for SSL Agro Empire')}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
